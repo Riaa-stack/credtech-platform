@@ -1,0 +1,50 @@
+branch_id,branch_name,city,state,manager,established_year,branch_type,total_officers,active_portfolio_cr,npa_pct,is_active,ifsc_prefix
+BR001,Mumbai MSME Hub Branch,Mumbai,Maharashtra,Neha Sharma,2010,Urban,10,51.43,3.66,1,
+BR002,Pune Central Branch,Pune,Maharashtra,Shalini Verma,2010,Urban,10,51.43,3.66,1,
+BR003,Delhi MSME Hub Branch,Delhi,Delhi,Kavita Verma,2010,Urban,10,51.43,3.66,1,
+BR004,Jaipur Central Branch,Jaipur,Rajasthan,Kavita Reddy,2010,Urban,10,51.43,3.66,1,
+BR005,Lucknow MSME Hub Branch,Lucknow,Uttar Pradesh,Vikram Sharma,2010,Urban,10,51.43,3.66,1,
+BR006,Patna Central Branch,Patna,Bihar,Anil Gupta,2010,Urban,10,51.43,3.66,1,
+BR007,Bhopal MSME Hub Branch,Bhopal,Madhya Pradesh,Ravi Verma,2010,Urban,10,51.43,3.66,1,
+BR008,Ahmedabad Central Branch,Ahmedabad,Gujarat,Rajesh Nair,2010,Urban,10,51.43,3.66,1,
+BR009,Surat MSME Hub Branch,Surat,Gujarat,Deepa Kulkarni,2010,Urban,10,51.43,3.66,1,
+BR010,Bengaluru Central Branch,Bengaluru,Karnataka,Manoj Verma,2010,Urban,10,51.43,3.66,1,
+BR011,Hyderabad MSME Hub Branch,Hyderabad,Telangana,Shalini Mehta,2010,Urban,10,51.43,3.66,1,
+BR012,Coimbatore Central Branch,Coimbatore,Tamil Nadu,Vikram Verma,2010,Urban,10,51.43,3.66,1,
+BR013,Thane MSME Branch,Thane,Gujarat,Gopal Virk,2012,Rural,20,158.14,8.87,1,KLgN
+BR014,Pune Retail Hub,Pune,Rajasthan,Viraj Murthy,2005,Semi-Urban,20,170.14,7.15,1,Rmmd
+BR015,Hyderabad Retail Branch,Hyderabad,Karnataka,Chatresh Bakshi,2012,Semi-Urban,6,37.4,5.08,1,qZdp
+BR016,Pune MSME Hub,Pune,MP,Viraj Samra,2020,Semi-Urban,18,56.51,2.33,1,nQjE
+BR017,Kolkata Retail Branch,Kolkata,Rajasthan,Frederick Ram,2015,Rural,11,40.55,2.74,1,KNUt
+BR018,Lucknow Retail Hub,Lucknow,UP,Oliver Virk,2022,Semi-Urban,9,185.91,10.75,1,zNmY
+BR019,Coimbatore MSME Branch,Coimbatore,Delhi,Dayita Bhat,2021,Semi-Urban,4,47.62,5.8,1,DNoG
+BR020,Chennai Retail Hub,Chennai,West Bengal,Eesha Salvi,2009,Semi-Urban,8,11.68,6.76,1,Kppz
+BR021,Ludhiana Retail Branch,Ludhiana,Tamil Nadu,Arin Murthy,2008,Semi-Urban,9,114.9,3.46,1,edTj
+BR022,Thane MSME Hub,Thane,Tamil Nadu,Zaitra Madan,2006,Urban,10,198.09,11.31,1,iuMM
+BR023,Kolkata Retail Branch,Kolkata,Telangana,Ekalinga Zacharia,2014,Semi-Urban,13,105.2,3.56,1,pLMe
+BR024,Kolkata Retail Hub,Kolkata,UP,Ekanta Chacko,2011,Rural,9,94.43,7.16,1,KIHW
+BR025,Vadodara MSME Branch,Vadodara,Maharashtra,Vrishti Gaba,2014,Semi-Urban,17,21.12,11.7,1,sSEa
+BR026,Nashik Retail Hub,Nashik,West Bengal,Nimrat Rama,2022,Urban,6,155.13,10.5,1,nnzZ
+BR027,Agra Retail Branch,Agra,Maharashtra,Unni Subramanian,2005,Rural,9,111.09,3.79,1,ukTF
+BR028,Chennai MSME Hub,Chennai,Tamil Nadu,Dominic Biswas,2007,Urban,7,73.11,6.84,1,HbSE
+BR029,Patna Retail Branch,Patna,Gujarat,Daksha Pant,2005,Semi-Urban,15,173.15,6.17,1,zePP
+BR030,Thane Retail Hub,Thane,West Bengal,Chaitanya Kala,2020,Urban,6,91.56,4.6,1,BdFB
+BR031,Kanpur MSME Branch,Kanpur,Gujarat,Omisha Chakraborty,2014,Urban,7,193.92,5.82,1,TGoL
+BR032,Thane Retail Hub,Thane,UP,Niharika Comar,2013,Urban,16,188.54,4.04,1,KThZ
+BR033,Bengaluru Retail Branch,Bengaluru,West Bengal,Falguni Deol,2006,Urban,7,167.94,1.41,1,cMOf
+BR034,Jaipur MSME Hub,Jaipur,Telangana,Edhitha Chahal,2016,Urban,17,109.86,10.9,1,OokM
+BR035,Indore Retail Branch,Indore,Delhi,Ishanvi Raman,2005,Urban,12,125.27,8.09,1,JRfV
+BR036,Nagpur Retail Hub,Nagpur,UP,Eesha Merchant,2013,Semi-Urban,16,126.72,2.77,1,ZuNW
+BR037,Kanpur MSME Branch,Kanpur,Telangana,Dipta Yadav,2012,Rural,12,177.36,10.04,1,YMAA
+BR038,Vadodara Retail Hub,Vadodara,Karnataka,Ranveer Nagar,2017,Urban,14,146.29,7.55,1,CiwC
+BR039,Surat Retail Branch,Surat,Telangana,Dalbir Raj,2020,Urban,7,123.24,9.46,1,PRuV
+BR040,Vadodara MSME Hub,Vadodara,UP,Dhruv Vaidya,2008,Semi-Urban,16,9.5,2.71,1,VQye
+BR041,Nagpur Retail Branch,Nagpur,Rajasthan,Indrajit Patla,2008,Rural,10,145.65,8.75,1,AhSh
+BR042,Surat Retail Hub,Surat,Delhi,Zilmil Gulati,2007,Urban,18,10.17,6.53,1,Ddmc
+BR043,Lucknow MSME Branch,Lucknow,Tamil Nadu,Aditya Khurana,2005,Urban,16,63.94,2.31,1,PRIe
+BR044,Thane Retail Hub,Thane,MP,Rajeshri Dara,2017,Semi-Urban,7,94.38,8.58,1,GZTE
+BR045,Visakhapatnam Retail Branch,Visakhapatnam,Karnataka,Dhriti Sarraf,2015,Rural,13,171.89,5.67,1,EApP
+BR046,Vadodara MSME Hub,Vadodara,Tamil Nadu,Elijah Trivedi,2018,Semi-Urban,10,47.02,10.85,1,Gjpk
+BR047,Chennai Retail Branch,Chennai,Telangana,Elijah Krishnamurthy,2019,Semi-Urban,18,71.98,9.68,1,nwVU
+BR048,Patna Retail Hub,Patna,West Bengal,Bhavini Prabhu,2008,Urban,9,48.9,6.99,1,VMXX
+BR049,Patna MSME Branch,Patna,Delhi,Omkaar Tandon,2006,Semi-Urban,16,59.88,1.21,1,fBcS

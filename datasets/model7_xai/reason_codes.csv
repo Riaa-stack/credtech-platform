@@ -1,0 +1,13 @@
+reason_code,reason_label,impact_direction,description,avg_weight,created_date
+RC001,High credit utilization,NEGATIVE,Credit utilization above 70%,0.41,2020-09-13
+RC002,Strong payment history,POSITIVE,All payments on time for 24+ months,0.62,2020-10-14
+RC003,Thin credit file,NEGATIVE,Less than 12 months credit history,0.41,2022-04-28
+RC004,Multiple derogatory marks,NEGATIVE,2+ defaults in last 3 years,0.98,2020-12-27
+RC005,High income stability,POSITIVE,Consistent salary credits,0.8,2020-08-02
+RC006,Digital footprint strong,POSITIVE,Active utility & UPI payments,0.42,2023-08-23
+RC007,Fraud risk elevated,NEGATIVE,Device/IP anomalies detected,0.51,2020-11-26
+RC008,Low bank balance,NEGATIVE,Avg balance < 3 months EMI,0.58,2021-04-13
+RC009,Diversified credit mix,POSITIVE,Mix of secured and unsecured products,0.53,2020-11-28
+RC010,Recent hard enquiries,NEGATIVE,3+ bureau pulls in 6 months,0.58,2022-05-09
+RC011,Income vs EMI mismatch,NEGATIVE,FOIR > 65%,0.95,2022-12-27
+RC012,Strong savings behaviour,POSITIVE,Regular SIP/RD contributions,0.82,2023-08-22

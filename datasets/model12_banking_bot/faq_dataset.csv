@@ -1,0 +1,11 @@
+faq_id,question,answer,category,upvotes,created_date
+F001,How to check my credit score?,Visit the CIBIL website or use your bank's app to check your score for free once a year.,CREDIT_SCORE,258,2024-12-01
+F002,Why was my loan rejected?,"Loans are rejected due to low credit score, high FOIR, insufficient income proof, or fraud flags.",LOAN,818,2023-10-21
+F003,How long does loan approval take?,"With AI-powered platforms, approval can happen in minutes for pre-approved customers, or 2-3 days for regular applications.",LOAN,310,2023-02-22
+F004,What documents are needed for a personal loan?,"Aadhaar, PAN, last 3 months salary slips, last 6 months bank statement, and Form-16.",LOAN,198,2023-10-09
+F005,How to reduce EMI burden?,"You can opt for a longer tenure, prepay a lump sum, or request loan restructuring from your bank.",REPAYMENT,824,2021-10-15
+F006,What happens if I miss an EMI?,"Missing an EMI attracts a penalty, reduces credit score, and adds a DPD mark to your credit report.",REPAYMENT,855,2022-04-26
+F007,Can I pay EMI before due date?,"Yes, you can prepay. However some banks charge a prepayment penalty for fixed-rate loans.",REPAYMENT,201,2021-12-04
+F008,How to update KYC?,"Update KYC via bank branch, video KYC, or DigiLocker based on your bank's process.",KYC,959,2022-06-13
+F009,What is the minimum credit score for a home loan?,Most banks require a minimum CIBIL score of 700-750 for home loan eligibility.,CREDIT_SCORE,251,2021-08-05
+F010,How to report fraud?,"Call your bank's 24x7 helpline immediately, block your card via app, and file complaint at cybercrime.gov.in",FRAUD,253,2022-02-26

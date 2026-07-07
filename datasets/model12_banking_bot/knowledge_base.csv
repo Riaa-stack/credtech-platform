@@ -1,0 +1,21 @@
+kb_id,question,category,answer,difficulty_level,created_date,view_count
+KB001,What is CIBIL score?,CREDIT_SCORE,A CIBIL score is a 3-digit number ranging from 300 to 900 that represents your creditworthiness based on your credit history.,BEGINNER,2023-10-09,427
+KB002,How to improve credit score?,CREDIT_IMPROVEMENT,"Pay EMIs on time, reduce credit utilization below 30%, and avoid multiple loan applications simultaneously.",BEGINNER,2020-05-31,225
+KB003,What is EMI?,EMI,Equated Monthly Installment (EMI) is a fixed monthly payment made to repay a loan over a specified tenure.,BEGINNER,2020-07-24,407
+KB004,What is FOIR?,RISK,Fixed Obligation to Income Ratio (FOIR) measures your monthly debt obligations as a percentage of your income. Banks prefer FOIR below 50%.,INTERMEDIATE,2020-12-27,178
+KB005,What is NPA?,BANKING,Non-Performing Asset (NPA) is a loan where the borrower has not made principal or interest payments for more than 90 days.,INTERMEDIATE,2022-09-18,220
+KB006,What is KYC?,KYC,"Know Your Customer (KYC) is a process to verify customer identity using documents like Aadhaar, PAN, passport etc.",BEGINNER,2023-05-12,336
+KB007,What is a credit bureau?,CREDIT_SCORE,"Credit bureaus (CIBIL, Experian, Equifax, CRIF) maintain credit history records and generate credit scores.",BEGINNER,2020-08-24,238
+KB008,What is debt consolidation?,LOAN,Debt consolidation combines multiple high-interest debts into a single loan with a lower interest rate.,INTERMEDIATE,2021-08-14,51
+KB009,What is loan restructuring?,REPAYMENT,"Loan restructuring modifies loan terms (EMI, tenure, rate) to help borrowers facing financial difficulty.",INTERMEDIATE,2021-05-02,110
+KB010,What are DPD days?,REPAYMENT,Days Past Due (DPD) is the number of days a payment is overdue. High DPD negatively impacts credit score.,INTERMEDIATE,2020-06-22,330
+KB011,What is NACH mandate?,REPAYMENT,National Automated Clearing House (NACH) mandate enables automatic deduction of EMI from your bank account.,BEGINNER,2023-09-22,379
+KB012,How does AI credit scoring work?,AI,"AI credit scoring uses machine learning to analyse payment history, bank transactions, digital behaviour and more to predict creditworthiness.",ADVANCED,2021-10-20,265
+KB013,What is credit utilization?,CREDIT_SCORE,Credit utilization is the percentage of your credit limit you are currently using. Lower is better for your score.,BEGINNER,2024-10-24,420
+KB014,What is a hard enquiry?,CREDIT_SCORE,"A hard enquiry happens when a lender pulls your credit report during a loan application, temporarily reducing your score.",INTERMEDIATE,2021-11-08,100
+KB015,What is Aadhaar eKYC?,KYC,Aadhaar eKYC uses biometric or OTP verification to instantly verify your identity digitally using your Aadhaar number.,BEGINNER,2021-09-21,273
+KB016,What is DigiLocker?,KYC,"DigiLocker is a government platform to access and share verified digital copies of documents like Aadhaar, PAN, DL.",BEGINNER,2024-11-16,333
+KB017,What is a moratorium?,REPAYMENT,A moratorium is a temporary pause on EMI payments granted by the lender during financial difficulty.,INTERMEDIATE,2021-06-05,35
+KB018,What is SARFAESI Act?,BANKING,SARFAESI Act allows banks to auction properties pledged as collateral to recover loans without court intervention.,ADVANCED,2020-05-07,185
+KB019,What is credit score impact of settlements?,CREDIT_SCORE,"Settled loans are marked as 'Settled' not 'Closed' on credit reports, negatively impacting score for 7 years.",INTERMEDIATE,2021-09-02,420
+KB020,What is income proof for loan?,LOAN,"Income proof documents include salary slips, Form-16, ITR, bank statements, GST returns depending on employment type.",BEGINNER,2023-03-25,221

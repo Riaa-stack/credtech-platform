@@ -1,0 +1,289 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 16px);
+
+  --font-sans: "Inter", "Roboto", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", "Inter", sans-serif;
+  --font-mono: "IBM Plex Sans", ui-monospace, monospace;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-danger: var(--danger);
+  --color-danger-foreground: var(--danger-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+:root {
+  --radius: 1.25rem;
+
+  /* Google Light Theme Base */
+  --background: oklch(0.98 0 0); /* #f8f9fa */
+  --foreground: oklch(0.23 0.01 260); /* #202124 */
+
+  --card: oklch(1 0 0); /* #ffffff */
+  --card-foreground: oklch(0.23 0.01 260);
+  
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.23 0.01 260);
+
+  /* Primary Blue (Google Blue) */
+  --primary: oklch(0.58 0.16 260); /* #4285F4 */
+  --primary-foreground: oklch(1 0 0); 
+
+  /* Secondary */
+  --secondary: oklch(0.95 0 0); /* #f1f3f4 */
+  --secondary-foreground: oklch(0.32 0.01 260); 
+
+  /* Accents */
+  --accent: oklch(0.95 0 0);
+  --accent-foreground: oklch(0.23 0.01 260);
+
+  --muted: oklch(0.95 0 0);
+  --muted-foreground: oklch(0.5 0.01 260); /* #5f6368 */
+
+  --success: oklch(0.65 0.15 150); /* #34A853 (Google Green) */
+  --success-foreground: oklch(1 0 0);
+  --warning: oklch(0.81 0.17 80); /* #FBBC04 (Google Yellow) */
+  --warning-foreground: oklch(0.23 0.01 260);
+  --danger: oklch(0.60 0.20 25); /* #EA4335 (Google Red) */
+  --danger-foreground: oklch(1 0 0);
+  --destructive: oklch(0.60 0.20 25);
+  --destructive-foreground: oklch(1 0 0);
+
+  --border: oklch(0.9 0 0); /* #dadce0 */
+  --input: oklch(0.9 0 0);
+  --ring: oklch(0.58 0.16 260);
+
+  /* Claymorphism Shadows (Light Mode) */
+  --clay-card: 
+    8px 8px 16px rgba(0, 0, 0, 0.06),
+    -8px -8px 16px rgba(255, 255, 255, 1),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.8),
+    inset -2px -2px 4px rgba(0, 0, 0, 0.03);
+
+  --clay-btn: 
+    4px 4px 8px rgba(0, 0, 0, 0.06),
+    -4px -4px 8px rgba(255, 255, 255, 1),
+    inset 1px 1px 2px rgba(255, 255, 255, 0.8),
+    inset -1px -1px 2px rgba(0, 0, 0, 0.03);
+
+  --clay-btn-active: 
+    inset 4px 4px 8px rgba(0, 0, 0, 0.08),
+    inset -4px -4px 8px rgba(255, 255, 255, 0.6);
+}
+
+.dark {
+  /* Google Dark Theme Base */
+  --background: oklch(0.23 0.01 260); /* #202124 */
+  --foreground: oklch(0.95 0.01 260); /* #e8eaed */
+
+  --card: oklch(0.27 0.01 260); /* #303134 */
+  --card-foreground: oklch(0.95 0.01 260);
+  
+  --popover: oklch(0.3 0.01 260); /* #3c4043 */
+  --popover-foreground: oklch(0.95 0.01 260);
+
+  /* Primary Blue (Google Blue Light) */
+  --primary: oklch(0.65 0.15 250); /* #8ab4f8 */
+  --primary-foreground: oklch(0.23 0.01 260);
+
+  /* Secondary */
+  --secondary: oklch(0.32 0.01 260); 
+  --secondary-foreground: oklch(0.85 0.01 260);
+
+  /* Accents */
+  --accent: oklch(0.32 0.01 260);
+  --accent-foreground: oklch(0.95 0.01 260);
+
+  --muted: oklch(0.32 0.01 260);
+  --muted-foreground: oklch(0.7 0.01 260);
+
+  --success: oklch(0.68 0.13 150); /* #81c995 */
+  --success-foreground: oklch(0.23 0.01 260);
+  --warning: oklch(0.75 0.16 80); /* #fde293 */
+  --warning-foreground: oklch(0.23 0.01 260);
+  --danger: oklch(0.65 0.18 25); /* #f28b82 */
+  --danger-foreground: oklch(0.95 0.01 260);
+  --destructive: oklch(0.65 0.18 25);
+  --destructive-foreground: oklch(0.95 0.01 260);
+
+  --border: oklch(0.4 0.01 260); /* #5f6368 */
+  --input: oklch(0.3 0.01 260);
+  --ring: oklch(0.65 0.15 250);
+
+  /* Claymorphism Shadows (Dark Mode) */
+  --clay-card: 
+    8px 8px 16px rgba(0, 0, 0, 0.4),
+    -8px -8px 16px rgba(255, 255, 255, 0.03),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.05),
+    inset -2px -2px 4px rgba(0, 0, 0, 0.3);
+
+  --clay-btn: 
+    4px 4px 8px rgba(0, 0, 0, 0.4),
+    -4px -4px 8px rgba(255, 255, 255, 0.03),
+    inset 1px 1px 2px rgba(255, 255, 255, 0.08),
+    inset -1px -1px 2px rgba(0, 0, 0, 0.3);
+
+  --clay-btn-active: 
+    inset 4px 4px 8px rgba(0, 0, 0, 0.5),
+    inset -4px -4px 8px rgba(255, 255, 255, 0.02);
+}
+
+/* Claymorphic Utilities */
+@utility clay-card {
+  background: var(--card);
+  box-shadow: var(--clay-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all 0.3s ease-in-out;
+}
+
+@utility clay-btn {
+  background: var(--card);
+  box-shadow: var(--clay-btn);
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) - 4px);
+  transition: all 0.2s ease-in-out;
+}
+
+@utility clay-btn-primary {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  box-shadow: 
+    4px 4px 8px rgba(0, 0, 0, 0.2),
+    -2px -2px 6px rgba(255, 255, 255, 0.3),
+    inset 1px 1px 2px rgba(255, 255, 255, 0.3),
+    inset -1px -1px 2px rgba(0, 0, 0, 0.2);
+  border: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.dark .clay-btn-primary {
+  box-shadow: 
+    4px 4px 8px rgba(0, 0, 0, 0.4),
+    -2px -2px 6px rgba(138, 180, 248, 0.1),
+    inset 1px 1px 2px rgba(255, 255, 255, 0.3),
+    inset -1px -1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.clay-btn:active, .clay-btn-primary:active {
+  box-shadow: var(--clay-btn-active);
+  transform: translateY(2px);
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+@utility font-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Fallback mapping for older components that used glass/glow */
+@utility glass {
+  @apply clay-card;
+}
+
+@utility shadow-glow {
+  @apply clay-card;
+}
+
+@utility hero-bg {
+  background: var(--background);
+}
+
+@utility mesh-bg {
+  display: none; /* Removed neon gradients per user request */
+}
+
+@utility gradient-text {
+  color: var(--primary);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    background-color: var(--background);
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+  h1, h2, h3, h4, h5 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+}
+
+/* OVERRIDES to remove Gradients and Glassmorphism */
+:root, .dark {
+  --gradient-primary: linear-gradient(135deg, var(--primary) 0%, var(--primary) 100%);
+}
+
+@utility gradient-text {
+  color: var(--primary);
+  background: none;
+  -webkit-background-clip: border-box;
+  -webkit-text-fill-color: currentcolor;
+}
+
+@utility blur-3xl {
+  display: none !important;
+}
+@utility blur-2xl {
+  display: none !important;
+}
+@utility blur-xl {
+  display: none !important;
+}
+@utility blur-lg {
+  display: none !important;
+}
+@utility blur-md {
+  display: none !important;
+}
+
+@utility shadow-glow {
+  box-shadow: var(--clay-btn);
+}
+
+@utility shadow-elegant {
+  box-shadow: var(--clay-card);
+}

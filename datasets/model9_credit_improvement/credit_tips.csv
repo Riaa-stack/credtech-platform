@@ -1,0 +1,13 @@
+tip_id,tip_text,category,difficulty_level,target_segment,expected_score_gain,created_date
+TIP0001,Pay all EMIs before due date to avoid late payment marks,KYC,BEGINNER,PENSIONER,49,2024-07-04
+TIP0002,Keep credit utilization below 30% for better score,CREDIT_MIX,BEGINNER,STUDENT,38,2021-09-11
+TIP0003,Do not apply for multiple loans simultaneously,SAVINGS,BEGINNER,SELF_EMPLOYED,20,2024-05-14
+TIP0004,Maintain a savings buffer of at least 3 months EMI,PAYMENT,ADVANCED,PENSIONER,42,2021-10-29
+TIP0005,Link your UPI and utility payments to improve digital footprint,PAYMENT,INTERMEDIATE,FARMER,36,2023-11-17
+TIP0006,Ensure Aadhaar and PAN are linked for seamless KYC,BEHAVIOUR,INTERMEDIATE,STUDENT,27,2023-02-13
+TIP0007,Consider closing unused credit cards to reduce risk,KYC,BEGINNER,SELF_EMPLOYED,39,2020-10-03
+TIP0008,File ITR annually even with exempt income,CREDIT_MIX,INTERMEDIATE,SALARIED,43,2023-09-15
+TIP0009,Opt for auto-debit for all recurring payments,PAYMENT,ADVANCED,SALARIED,17,2022-08-02
+TIP0010,Monitor your CIBIL report every 6 months for errors,SAVINGS,ADVANCED,STUDENT,28,2021-12-03
+TIP0011,Build emergency fund before taking additional credit,BEHAVIOUR,ADVANCED,SALARIED,11,2020-11-29
+TIP0012,Diversify credit mix with a mix of secured and unsecured products,PAYMENT,ADVANCED,STUDENT,13,2024-03-14

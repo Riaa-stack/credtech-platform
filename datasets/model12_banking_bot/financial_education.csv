@@ -1,0 +1,11 @@
+content_id,title,description,category,level,read_time,views,published_date
+FE001,Understanding Credit Score,A credit score measures your creditworthiness on a scale of 300-900. Higher scores unlock better loan rates.,CREDIT_SCORE,BEGINNER,5 min,4081,2021-07-07
+FE002,Power of Compound Interest,"Learn how compound interest works for both savings and debt, and why early investing matters.",SAVINGS,INTERMEDIATE,8 min,743,2023-01-21
+FE003,Emergency Fund Basics,Why you need 3-6 months of expenses saved before taking any loan or investment.,SAVINGS,BEGINNER,4 min,2817,2024-05-08
+FE004,Good Debt vs Bad Debt,Not all debt is harmful. Learn which debts build wealth and which drain it.,FINANCIAL_LITERACY,INTERMEDIATE,6 min,2489,2024-03-22
+FE005,Reading Your Credit Report,Step-by-step guide to interpreting your CIBIL report and identifying errors.,CREDIT_SCORE,INTERMEDIATE,10 min,4333,2024-05-14
+FE006,Tax Benefits on Home Loan,Section 80C and 24(b) deductions can save significant tax on home loan repayments.,TAX,ADVANCED,7 min,2006,2022-08-19
+FE007,Understanding FOIR,How banks calculate your Fixed Obligation to Income Ratio and why keeping it below 50% matters.,LOAN,INTERMEDIATE,5 min,2183,2021-06-12
+FE008,Digital Payment Safety,"Best practices to stay safe with UPI, net banking and card transactions.",FRAUD,BEGINNER,6 min,3444,2022-09-11
+FE009,Investment Options for Beginners,"Overview of FD, RD, PPF, SIP, NPS - which is right for your goal and risk appetite.",INVESTMENT,BEGINNER,10 min,2607,2022-11-13
+FE010,Loan Foreclosure Guide,When to foreclose a loan early and how to calculate savings on interest.,REPAYMENT,INTERMEDIATE,6 min,4757,2022-08-29

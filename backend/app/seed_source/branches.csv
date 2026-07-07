@@ -1,0 +1,16 @@
+branch_id,branch_name,city,state,manager,established_year,branch_type,total_officers,active_portfolio_cr,npa_pct,is_active,ifsc_prefix
+BR001,Mumbai MSME Hub Branch,Mumbai,Maharashtra,Neha Sharma,2010,Urban,10,51.43,3.66,1,
+BR002,Pune Central Branch,Pune,Maharashtra,Shalini Verma,2010,Urban,10,51.43,3.66,1,
+BR003,Delhi MSME Hub Branch,Delhi,Delhi,Kavita Verma,2010,Urban,10,51.43,3.66,1,
+BR004,Jaipur Central Branch,Jaipur,Rajasthan,Kavita Reddy,2010,Urban,10,51.43,3.66,1,
+BR005,Lucknow MSME Hub Branch,Lucknow,Uttar Pradesh,Vikram Sharma,2010,Urban,10,51.43,3.66,1,
+BR006,Patna Central Branch,Patna,Bihar,Anil Gupta,2010,Urban,10,51.43,3.66,1,
+BR007,Bhopal MSME Hub Branch,Bhopal,Madhya Pradesh,Ravi Verma,2010,Urban,10,51.43,3.66,1,
+BR008,Ahmedabad Central Branch,Ahmedabad,Gujarat,Rajesh Nair,2010,Urban,10,51.43,3.66,1,
+BR009,Surat MSME Hub Branch,Surat,Gujarat,Deepa Kulkarni,2010,Urban,10,51.43,3.66,1,
+BR010,Bengaluru Central Branch,Bengaluru,Karnataka,Manoj Verma,2010,Urban,10,51.43,3.66,1,
+BR011,Hyderabad MSME Hub Branch,Hyderabad,Telangana,Shalini Mehta,2010,Urban,10,51.43,3.66,1,
+BR012,Coimbatore Central Branch,Coimbatore,Tamil Nadu,Vikram Verma,2010,Urban,10,51.43,3.66,1,
+BR013,Thane MSME Branch,Thane,Gujarat,Gopal Virk,2012,Rural,20,158.14,8.87,1,KLgN
+BR014,Pune Retail Hub,Pune,Rajasthan,Viraj Murthy,2005,Semi-Urban,20,170.14,7.15,1,Rmmd
+BR015,Hyderabad Retail Branch,Hyderabad,Karnataka,Chatresh Bakshi,2012,Semi-Urban,6,37.4,5.08,1,qZdp

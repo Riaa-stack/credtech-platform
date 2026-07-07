@@ -1,0 +1,44 @@
+{
+  "BEHAVIOUR": [
+    "Ensure Aadhaar and PAN are linked for seamless KYC",
+    "Pay all EMIs before due date to avoid late payment marks",
+    "File ITR annually even with exempt income",
+    "Consider closing unused credit cards to reduce risk",
+    "Diversify credit mix with a mix of secured and unsecured products"
+  ],
+  "CREDIT_MIX": [
+    "File ITR annually even with exempt income",
+    "Build emergency fund before taking additional credit",
+    "Link your UPI and utility payments to improve digital footprint",
+    "Consider closing unused credit cards to reduce risk",
+    "Do not apply for multiple loans simultaneously"
+  ],
+  "KYC": [
+    "Monitor your CIBIL report every 6 months for errors",
+    "Consider closing unused credit cards to reduce risk",
+    "Pay all EMIs before due date to avoid late payment marks",
+    "Diversify credit mix with a mix of secured and unsecured products",
+    "Do not apply for multiple loans simultaneously"
+  ],
+  "PAYMENT": [
+    "Monitor your CIBIL report every 6 months for errors",
+    "Ensure Aadhaar and PAN are linked for seamless KYC",
+    "Opt for auto-debit for all recurring payments",
+    "Do not apply for multiple loans simultaneously",
+    "Link your UPI and utility payments to improve digital footprint"
+  ],
+  "SAVINGS": [
+    "Do not apply for multiple loans simultaneously",
+    "Ensure Aadhaar and PAN are linked for seamless KYC",
+    "Consider closing unused credit cards to reduce risk",
+    "Monitor your CIBIL report every 6 months for errors",
+    "Opt for auto-debit for all recurring payments"
+  ],
+  "UTILIZATION": [
+    "Do not apply for multiple loans simultaneously",
+    "Maintain a savings buffer of at least 3 months EMI",
+    "Keep credit utilization below 30% for better score",
+    "Opt for auto-debit for all recurring payments",
+    "Consider closing unused credit cards to reduce risk"
+  ]
+}

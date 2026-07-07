@@ -1,0 +1,21 @@
+feature_id,feature_name,feature_type,description,used_in_ml,data_source,model_version,created_date
+FM0001,bureau_score,numeric,Credit bureau composite score,True,CIBIL/Equifax,v2.2,2023-10-15
+FM0002,credit_utilization,ratio,Revolving credit utilization %,True,Bank records,v2.1,2020-09-02
+FM0003,credit_age_months,numeric,Age of oldest credit account,True,Bureau,v2.0,2021-03-02
+FM0004,derogatory_marks,count,Defaults/missed/DPD accounts,True,Bureau,v3.0,2021-12-21
+FM0005,monthly_income,numeric,Verified monthly income INR,True,Bank statement/ITR,v2.0,2022-01-16
+FM0006,income_stability_score,ratio,Income consistency score 0-1,True,Bank transactions,v2.1,2022-03-15
+FM0007,avg_monthly_balance,numeric,3-month avg bank balance,True,Bank statement,v2.0,2022-10-24
+FM0008,payment_consistency,ratio,On-time payment rate 0-1,True,Repayment history,v2.0,2024-05-05
+FM0009,digital_footprint_score,ratio,Digital behaviour index 0-1,True,App/UPI data,v3.0,2023-02-28
+FM0010,fraud_risk_score,ratio,Fraud risk probability 0-1,True,Fraud model,v2.0,2023-08-12
+FM0011,utility_payment_score,ratio,Utility bill payment consistency,True,Digital behaviour,v1.1,2024-04-26
+FM0012,savings_score,ratio,Savings behaviour index,True,Bank cashflow,v2.2,2022-05-22
+FM0013,bank_cashflow_score,ratio,Net cashflow health score,True,Bank transactions,v2.0,2024-08-08
+FM0014,merchant_trust_score,ratio,UPI merchant network score,True,UPI data,v3.0,2024-06-07
+FM0015,verification_confidence_score,ratio,KYC confidence composite,True,KYC model,v2.0,2024-02-23
+FM0016,behavioural_risk_score,ratio,Behavioural risk from patterns,True,ML model,v1.2,2021-01-24
+FM0017,age,numeric,Applicant age in years,True,Demographics,v2.2,2024-07-15
+FM0018,dependents_count,count,Number of financial dependents,False,Profile,v1.0,2024-04-18
+FM0019,employment_duration_months,numeric,Months at current employer,True,Employment,v1.0,2024-04-04
+FM0020,loan_amount_requested,numeric,Requested loan in INR,True,Application,v1.2,2024-11-12

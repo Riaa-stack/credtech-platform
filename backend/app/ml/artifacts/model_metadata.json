@@ -1,0 +1,100 @@
+{
+  "model_version": "v1.0-hackathon",
+  "algorithm": "HistGradientBoostingClassifier + isotonic calibration",
+  "features": [
+    "utility_payment_score",
+    "digital_footprint_score",
+    "behavioural_risk_score",
+    "savings_score",
+    "merchant_trust_score",
+    "bank_cashflow_score",
+    "fraud_risk_score",
+    "verification_confidence_score",
+    "age",
+    "debt_to_income_ratio",
+    "income_expense_ratio",
+    "repayment_velocity",
+    "cashflow_trend",
+    "digital_engagement_index",
+    "fraud_composite_score",
+    "kyc_confidence_composite",
+    "credit_health_index"
+  ],
+  "test_auc": 0.9573,
+  "test_avg_precision": 0.8835,
+  "operating_threshold": 0.3333,
+  "train_rows": 1758,
+  "test_rows": 386,
+  "val_rows": 382,
+  "train_default_rate": 0.2776,
+  "feature_importance": [
+    {
+      "feature": "behavioural_risk_score",
+      "importance": 0.024909505440478815
+    },
+    {
+      "feature": "utility_payment_score",
+      "importance": 0.011557370849406149
+    },
+    {
+      "feature": "bank_cashflow_score",
+      "importance": 0.00802943369315042
+    },
+    {
+      "feature": "savings_score",
+      "importance": 0.003216743924708454
+    },
+    {
+      "feature": "fraud_risk_score",
+      "importance": 0.0015484024333581056
+    },
+    {
+      "feature": "digital_footprint_score",
+      "importance": 0.0008233654251352658
+    },
+    {
+      "feature": "fraud_composite_score",
+      "importance": -8.212043610282087e-05
+    },
+    {
+      "feature": "kyc_confidence_composite",
+      "importance": -0.00047867569991473974
+    },
+    {
+      "feature": "income_expense_ratio",
+      "importance": -0.0007617750980583408
+    },
+    {
+      "feature": "digital_engagement_index",
+      "importance": -0.0010113780025284994
+    },
+    {
+      "feature": "merchant_trust_score",
+      "importance": -0.0011323975925746485
+    },
+    {
+      "feature": "verification_confidence_score",
+      "importance": -0.0011821020670578959
+    },
+    {
+      "feature": "age",
+      "importance": -0.00120587377224551
+    },
+    {
+      "feature": "cashflow_trend",
+      "importance": -0.0014414297600139274
+    },
+    {
+      "feature": "debt_to_income_ratio",
+      "importance": -0.001535436048710485
+    },
+    {
+      "feature": "repayment_velocity",
+      "importance": -0.0017839584211266414
+    },
+    {
+      "feature": "credit_health_index",
+      "importance": -0.0018358239597178194
+    }
+  ]
+}

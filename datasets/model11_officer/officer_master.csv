@@ -1,0 +1,43 @@
+officer_id,name,branch,designation,email,role,date_joined,employee_id,mobile,target_monthly,cases_approved,cases_rejected,avg_processing_days,performance_rating,is_active
+OFF0001,Sneha Bose,BR006,Credit Officer,sneha.bose1@credtechfin.in,Loan Officer,2021-06-26,EMP8844wo,2570547617,42,474,34,2.2,Good,1
+OFF0002,Geeta Khan,BR006,Credit Officer,geeta.khan2@credtechfin.in,Branch Manager,2023-01-16,EMP3992Ai,6344216703,19,925,177,4.0,Good,1
+OFF0003,Yash Kumar,BR012,Credit Officer,yash.kumar3@credtechfin.in,Loan Officer,2018-02-22,EMP4918yI,8175638869,11,661,125,1.1,Average,1
+OFF0004,Asha Kumar,BR003,Credit Officer,asha.kumar4@credtechfin.in,Loan Officer,2022-05-11,EMP8451Zn,4749227534,48,679,41,3.8,Good,1
+OFF0005,Karan Malhotra,BR006,Credit Officer,karan.malhotra5@credtechfin.in,Loan Officer,2016-11-16,EMP7123cg,9915121006,36,398,23,1.7,Excellent,1
+OFF0006,Vivek Nair,BR008,Credit Officer,vivek.nair6@credtechfin.in,Loan Officer,2019-04-05,EMP7649TG,9260528165,18,860,30,1.1,Good,1
+OFF0007,Rohan Chatterjee,BR011,Credit Officer,rohan.chatterjee7@credtechfin.in,Risk Reviewer,2022-03-24,EMP8941Dx,1796587991,23,255,179,1.0,Average,0
+OFF0008,Asha Kumar,BR001,Credit Officer,asha.kumar8@credtechfin.in,Loan Officer,2024-08-01,EMP9662NX,3068600637,36,278,156,3.6,Good,1
+OFF0009,Suresh Saxena,BR002,Risk Analyst,suresh.saxena9@credtechfin.in,Loan Officer,2023-07-28,EMP0721zR,2209336887,15,775,138,3.6,Excellent,1
+OFF0010,Divya Chatterjee,BR001,Senior Credit Officer,divya.chatterjee10@credtechfin.in,Loan Officer,2021-07-20,EMP7072Ar,2911983525,32,714,130,4.7,Good,1
+OFF0011,Yash Shah,BR006,Credit Officer,yash.shah11@credtechfin.in,Risk Reviewer,2017-07-12,EMP9234ZF,0491233376,15,700,28,4.9,Below Average,1
+OFF0012,Priya Saxena,BR008,Senior Credit Officer,priya.saxena12@credtechfin.in,Loan Officer,2025-05-18,EMP5319vN,4707597161,22,488,65,1.9,Excellent,1
+OFF0013,Sneha Desai,BR012,Senior Credit Officer,sneha.desai13@credtechfin.in,Loan Officer,2017-06-11,EMP6158Zs,9553287570,17,183,37,3.8,Good,1
+OFF0014,Bhavna Menon,BR005,Credit Officer,bhavna.menon14@credtechfin.in,Loan Officer,2021-11-15,EMP7642FQ,5412627352,43,497,99,3.0,Good,1
+OFF0015,Suresh Khan,BR011,Senior Credit Officer,suresh.khan15@credtechfin.in,Loan Officer,2017-06-21,EMP0551rx,3275595297,39,279,108,4.2,Good,0
+OFF0016,Amit Rana,BR007,Branch Credit Manager,amit.rana16@credtechfin.in,Loan Officer,2022-09-10,EMP1476HA,8007547498,33,221,186,3.1,Average,1
+OFF0017,Lata Bose,BR003,Credit Officer,lata.bose17@credtechfin.in,Loan Officer,2023-04-20,EMP4545ZB,2006198238,30,831,68,2.5,Good,1
+OFF0018,Bhavna Malhotra,BR005,Risk Analyst,bhavna.malhotra18@credtechfin.in,Loan Officer,2023-07-19,EMP1770vl,1801620154,21,146,165,3.5,Good,1
+OFF0019,Yash Saxena,BR003,Branch Credit Manager,yash.saxena19@credtechfin.in,Branch Manager,2017-11-26,EMP3530TB,9669436004,12,505,64,1.8,Good,1
+OFF0020,Vivek Thakur,BR008,Credit Officer,vivek.thakur20@credtechfin.in,Loan Officer,2018-01-25,EMP3853nR,1505948441,27,717,194,4.7,Average,1
+OFF0021,Rohan Kumar,BR002,Senior Credit Officer,rohan.kumar21@credtechfin.in,Risk Reviewer,2019-06-07,EMP7097qw,3562705744,26,633,120,3.4,Average,1
+OFF0022,Nikhil Desai,BR002,Branch Credit Manager,nikhil.desai22@credtechfin.in,Loan Officer,2018-03-03,EMP2417yr,0685014072,40,883,39,4.8,Good,1
+OFF0023,Suresh Menon,BR006,Senior Credit Officer,suresh.menon23@credtechfin.in,Loan Officer,2019-12-14,EMP9924Rv,7443196838,46,562,59,3.1,Excellent,1
+OFF0024,Priya Singh,BR002,Credit Officer,priya.singh24@credtechfin.in,Risk Reviewer,2021-01-12,EMP8597BT,2911307337,35,499,148,1.5,Average,1
+OFF0025,Anita Malhotra,BR004,Branch Credit Manager,anita.malhotra25@credtechfin.in,Risk Reviewer,2018-01-31,EMP0870rL,9034486404,17,387,49,2.9,Excellent,1
+OFF0026,Rahul Desai,BR004,Credit Officer,rahul.desai26@credtechfin.in,Loan Officer,2022-03-27,EMP6726oj,2014633942,48,570,51,1.9,Below Average,1
+OFF0027,Lata Kumar,BR003,Risk Analyst,lata.kumar27@credtechfin.in,Loan Officer,2022-03-31,EMP5542VD,9596360522,29,184,142,2.2,Good,1
+OFF0028,Yash Khan,BR004,Credit Officer,yash.khan28@credtechfin.in,Loan Officer,2017-04-28,EMP4880Jw,8262601115,13,811,194,4.1,Excellent,0
+OFF0029,Swati Desai,BR004,Senior Credit Officer,swati.desai29@credtechfin.in,Loan Officer,2025-06-18,EMP5675tD,0183706550,25,834,67,4.6,Average,1
+OFF0030,Karan Chatterjee,BR003,Credit Officer,karan.chatterjee30@credtechfin.in,Loan Officer,2019-05-25,EMP5062cK,2295251948,11,536,70,3.7,Good,1
+OFF0031,Rahul Menon,BR001,Credit Officer,rahul.menon31@credtechfin.in,Risk Reviewer,2021-09-05,EMP4950hs,0994886804,17,544,40,4.7,Below Average,1
+OFF0032,Arjun Pandey,BR010,Credit Officer,arjun.pandey32@credtechfin.in,Loan Officer,2024-10-22,EMP6649QG,9193139395,33,404,104,4.2,Good,1
+OFF0033,Priya Agarwal,BR012,Credit Officer,priya.agarwal33@credtechfin.in,Loan Officer,2022-12-06,EMP0135Zo,6150957651,27,410,120,1.4,Excellent,1
+OFF0034,Bhavna Thakur,BR003,Senior Credit Officer,bhavna.thakur34@credtechfin.in,Risk Reviewer,2019-05-13,EMP9281lA,7568908615,36,657,139,3.4,Good,1
+OFF0035,Bhavna Menon,BR004,Credit Officer,bhavna.menon35@credtechfin.in,Loan Officer,2024-03-12,EMP4976qM,5710690507,33,965,105,1.7,Below Average,1
+OFF0036,Vivek Rana,BR001,Senior Credit Officer,vivek.rana36@credtechfin.in,Loan Officer,2021-01-26,EMP5158wL,3299625149,42,644,121,1.6,Good,1
+OFF0037,Meera Shah,BR009,Credit Officer,meera.shah37@credtechfin.in,Loan Officer,2019-01-12,EMP2536Xi,7116637209,41,970,101,2.8,Excellent,1
+OFF0038,Sneha Shah,BR012,Branch Credit Manager,sneha.shah38@credtechfin.in,Loan Officer,2021-11-12,EMP0452UW,4239430574,17,615,178,3.4,Good,1
+OFF0039,Bhavna Bose,BR004,Credit Officer,bhavna.bose39@credtechfin.in,Loan Officer,2020-04-11,EMP3748HI,9189209121,40,785,110,4.4,Average,1
+OFF0040,Suresh Mishra,BR008,Credit Officer,suresh.mishra40@credtechfin.in,Loan Officer,2019-07-28,EMP4660gr,7012309456,27,855,117,1.6,Average,1
+OFF0041,Priya Chatterjee,BR003,Credit Officer,priya.chatterjee41@credtechfin.in,Loan Officer,2021-05-22,EMP5691Do,7348289260,10,763,166,1.2,Good,1
+OFF0042,Arjun Desai,BR010,Credit Officer,arjun.desai42@credtechfin.in,Risk Reviewer,2019-02-28,EMP7907Cu,0187965531,13,550,113,3.1,Good,1

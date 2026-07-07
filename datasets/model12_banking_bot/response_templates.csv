@@ -1,0 +1,11 @@
+template_id,template_name,template_text,intent,language,created_date
+RT001,CREDIT_SCORE_RESPONSE,Your current creditworthiness score is {score}. This places you in the {band} risk category.,CHECK_CREDIT_SCORE,EN,2022-01-20
+RT002,EMI_RESPONSE,"Your next EMI of ₹{emi_amount} is due on {due_date}. You can pay via UPI, NACH, or net banking.",CHECK_EMI,TE,2023-06-02
+RT003,FRAUD_ALERT,We have detected suspicious activity on your account. Your account has been temporarily blocked. Please call 1800-XXX-XXXX.,FRAUD_ALERT,HI,2022-12-17
+RT004,LOAN_APPROVED,Congratulations! Your loan of ₹{amount} has been approved at {rate}% interest for {tenure} months.,LOAN_APPROVED,TA,2024-07-14
+RT005,LOAN_REJECTED,Your loan application could not be approved at this time. Main reasons: {reasons}. Please try after 6 months.,LOAN_REJECTED,TA,2023-07-28
+RT006,SCORE_IMPROVEMENT,"To improve your score, focus on: {recommendations}. Expected improvement: {expected_gain} points in {timeline}.",IMPROVE_SCORE,TE,2024-11-26
+RT007,PAYMENT_REMINDER,Reminder: Your EMI of ₹{amount} is due in {days} days. Please ensure sufficient balance.,PAYMENT_REMINDER,TE,2022-09-25
+RT008,KYC_PENDING,Your KYC verification is pending. Please complete it to continue your loan application.,KYC_PENDING,EN,2024-12-28
+RT009,GENERIC_HELP,"I can help you with credit scores, loans, EMI payments, fraud alerts, and financial advice. What do you need?",GENERIC,EN,2022-01-24
+RT010,BUREAU_EXPLANATION,Your credit score dropped due to: {reasons}. Here is how to address each factor: {solutions},SCORE_DROP,TA,2022-08-23
